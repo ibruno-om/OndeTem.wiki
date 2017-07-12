@@ -20,4 +20,4 @@
 * É objetiva quando sai para fazer compras;
 
 ### *Novas implementações*
-1. Notificações: Sempre que uma pergunta for cadastrada, quando alguma pergunta que o usuário cadastrou for respondida;
+Notificações aos usuários: Sempre que uma pergunta for cadastrada todos usuários recebem uma notificação; quando uma pergunta é respondida o usuário que cadastrou recebe um aviso de resposta.
