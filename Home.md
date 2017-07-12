@@ -13,7 +13,7 @@
 * Mora sozinha;
 * Se mudou para a cidade a pouco tempo e não está acostumada com a nova cidade;
 * Possui carro;
-* Possui renda de R$ 1400,00;
+* Possui renda de R$ 1.400,00;
 * Utiliza muito o celular, além das redes sociais, faz uso de outros aplicativos que a ajudem no seu dia a dia;
 * Trabalha e estuda;
 * Não tem muito tempo livre, por isso sempre procura alternativas para ganhar tempo, mas em seu tempo livre, gosta de cozinhar;
